@@ -5,19 +5,19 @@ Breakout PCB for the GDL-39 connector
 ## Connector
 The drawing shows the complete recommended PCB pattern for the connector.
 
-
-* 18 signal pads
+18 signal pads:
 * Pitch = 0.50 mm
 * Pad width = 0.30 mm
 * Pad length = 1.60 mm
 * Total contact span = 8.5 mm
-* Two NPTH locating holes:
-** Slot width = 0.6 mm
-** End radius = R0.85 (implies ~1.7 mm overall slot length)
-** Center-to-center spacing = 6.6 mm
-** Overall connector feature span = 14.1 mm
-** Two hold-down SMT pads in the center
-** Hold-down pad spacing = 1.0 mm between inner edges
+
+Two NPTH locating holes:
+* Slot width = 0.6 mm
+* End radius = R0.85 (implies ~1.7 mm overall slot length)
+* Center-to-center spacing = 6.6 mm
+* Overall connector feature span = 14.1 mm
+* Two hold-down SMT pads in the center
+* Hold-down pad spacing = 1.0 mm between inner edges
 
 
 ## Breakout board
